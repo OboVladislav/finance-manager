@@ -1,0 +1,42 @@
+# Compiled classes
+*.class
+target/
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Application data (раскомментируйте если не хотите версионировать данные пользователей)
+# data/
+# *.dat
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Build outputs
+*.jar
+*.war
+*.ear
+
+# Unit test
+surefire-reports/
+test-results/
